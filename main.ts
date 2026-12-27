@@ -1,3 +1,2 @@
 import fs from"fs"
-let n=fs.readdirSync("/input")[0]
-fs.writeFileSync("/output/"+n.replace(".in",".out"),(fs.readFileSync("/input/"+n)+"").replace(/(.)(.)/gu,"$2$1"))
+process.stdout.end((fs.readFileSync(0)+"").replace(/(.)(.)/gu,"$2$1"))
