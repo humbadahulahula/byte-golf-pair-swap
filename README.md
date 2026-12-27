@@ -8,4 +8,4 @@ Swap every adjacent pair of characters on each line, code point by code point. A
 
 [Bounty on make.fun](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2)
 
-Node 22 runs `main.ts`; it reads the one file in `/input` and writes the pair-swapped text to `/output` with the matching `.out` name. A single regex pass over non-LF character pairs does the swap, so pairs never cross lines. Example: `abcd` / `abc` becomes `badc` / `bac`.
+Node 22 runs `main.ts`; it reads the one file in `/input` and writes the pair-swapped text to `/output` with the matching `.out` name. A single regex pass over non-LF character pairs does the swap, so pairs never cross lines. Examples: `abcd` becomes `badc`, and `abc` becomes `bac`.
